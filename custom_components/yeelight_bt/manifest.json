@@ -12,16 +12,16 @@
     }
   ],
   "codeowners": [
-    "@hcoohb"
+    "@gerritb"
   ],
   "config_flow": true,
   "dependencies": [
     "bluetooth"
   ],
-  "documentation": "https://github.com/hcoohb/hass-yeelightbt",
+  "documentation": "https://github.com/gerritb/hass-yeelightbt",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/hcoohb/hass-yeelightbt/issues",
+  "issue_tracker": "https://github.com/gerritb/hass-yeelightbt/issues",
   "loggers": [
     "bleak",
     "bleak_retry_connector"

@@ -66,7 +66,7 @@ body:
     id: debugging_steps
     attributes:
       label: "Debugging procedure followed:"
-      description: "Did you followed all steps from the [debugging procedure](https://github.com/hcoohb/hass-yeelightbt#debugging), namely:"
+      description: "Did you followed all steps from the [debugging procedure](https://github.com/gerritb/hass-yeelightbt#debugging), namely:"
       options:
         - label: 1- Ensure smartphone will not connect with lamp
         - label: 2- The Yeelight_bt integration has been removed from HA.

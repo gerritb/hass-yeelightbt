@@ -14,18 +14,20 @@ This custom component can be installed in two different ways: `manually` or `usi
 
 ## 1. Installation using HACS (recommended)
 
-This repo is now in [HACS](https://hacs.xyz/).
+This fork is installed through [HACS](https://hacs.xyz/) as a custom repository.
 
-1. Install HACS follow the instructions [here](https://hacs.xyz/docs/setup/prerequisites)
-2. Search for `Yeelight bluetooth`
-3. Install and enjoy automatic updates
+1. Install HACS by following the instructions [here](https://hacs.xyz/docs/use/)
+2. In HACS, open the menu (⋮) → **Custom repositories**, add
+   `https://github.com/gerritb/hass-yeelightbt` with the type **Integration**
+3. Search for `Yeelight bluetooth`, install it and restart Home Assistant
 
+If the original `hcoohb/hass-yeelightbt` version is installed, remove it from HACS first.
 
 ## 2. Manual Installation
 
-1. Download the `hass-yeelight_bt.zip` file from the
-   [latest release](https://github.com/hcoohb/hass-yeelightbt/releases/latest).
-2. Unpack the release and copy the `custom_components/yeelight_bt` directory
+1. Download the source code archive of the
+   [latest release](https://github.com/gerritb/hass-yeelightbt/releases/latest).
+2. Unpack it and copy the `custom_components/yeelight_bt` directory
    into the `custom_components` directory of your Home Assistant
    installation.
 3. Ensure bluez is installed and accessible from HA (refer to next section)
@@ -113,5 +115,7 @@ Please ensure the following:
 9. check the logs and report. Thanks
 
 # Other info
+
+This is a fork of [hcoohb/hass-yeelightbt](https://github.com/hcoohb/hass-yeelightbt) by hcoohb, updated for current Home Assistant.
 
 Originally based on the work by Teemu Rytilahti [python-yeelightbt](https://github.com/rytilahti/python-yeelightbt), it has been completely re-written to improve stability and only focuses on the integration with HA.
